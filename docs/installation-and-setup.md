@@ -3,10 +3,10 @@ title: Installation and setup
 weight: 2
 ---
 
-Requires Go 1.27 or newer and Laravel Go `go.laravel.com v0.1.0`.
+Requires Go 1.27 or newer and Laravel Go `go.laravel.com v0.4.0`.
 
 ```sh
-go get github.com/spatie/laravel-schedule-monitor-go@v0.1.1
+go get github.com/spatie/laravel-schedule-monitor-go@v0.1.2
 ```
 
 Install the package explicitly. Installing the Go module alone does not activate it:
